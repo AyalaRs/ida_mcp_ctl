@@ -1,0 +1,28 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "ida-mcp-ctl",
+    "entryPoint": "ida_mcp_ctl_plugin.py",
+    "version": "0.0.1",
+    "idaVersions": ">=9.4",
+    "description": "...",
+    "license": "Private",
+    "categories": [
+		"...",
+		"...",
+		"..."
+    ],
+    "pythonDependencies": [],
+    "urls": {},
+    "authors": [
+		{
+			"name": "..."
+		}
+    ],
+    "keywords": [
+		"hex-rays",
+		"mcp",
+		"control"
+    ]
+  }
+}
